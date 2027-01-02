@@ -12,9 +12,9 @@
   </picture>
 </p>
 
-**Make a living, make friends or make trouble. People will remember.** Wanted World is our first game, an open-world multiplayer city that anyone can help build.
+**Make a living, make friends or make trouble. People will remember.** [Wanted World](https://github.com/HolyArcStudios/WantedWorld) is our first game, an open-world multiplayer city that anyone can help build.
 
-People spend years building on game worlds they don't own. Then a takedown notice arrives, and the work is gone. We're doing it differently. Wanted World will be open source, so it's yours to:
+People spend years building on game worlds they don't own. Then a takedown notice arrives, and the work is gone. We're doing it differently. Wanted World is open source, code and art, so it's yours to:
 
 - **Change.** The rules, the city, the cars and the sound.
 - **Share.** Put your version out there, and share your changes too.
@@ -75,7 +75,7 @@ AI helps a small team try bigger ideas. Use it for code, art, sound or writing. 
   <tr><td><strong>Guide Writers</strong></td><td>Write simple how-to guides.</td></tr>
   <tr><td><strong>Game Translators</strong></td><td>Translate the game and its guides.</td></tr>
   <tr><th colspan="2">Community</th></tr>
-  <tr><td><strong>Community Helpers</strong></td><td>Welcome people and help them find a first task.</td></tr>
+  <tr><td><strong>Community Helpers</strong></td><td>Welcome people and help them get started.</td></tr>
   <tr><td><strong>Event Hosts</strong></td><td>Run playtests and community nights.</td></tr>
   <tr><td><strong>Media Creators</strong></td><td>Make videos, screenshots and posts.</td></tr>
   <tr><td><strong>Game Testers</strong></td><td>Play test builds, find bugs and give feedback.</td></tr>
@@ -87,7 +87,7 @@ AI helps a small team try bigger ideas. Use it for code, art, sound or writing. 
 
 Anyone can contribute. You don't need to join a team, but you can apply anytime.
 
-**[How to contribute →](https://github.com/HolyArcStudios/.github/blob/main/CONTRIBUTING.md)**
+**[How to contribute →](https://github.com/HolyArcStudios/WantedWorld/blob/main/.github/CONTRIBUTING.md)**
 
 <p align="center">
   <picture>
